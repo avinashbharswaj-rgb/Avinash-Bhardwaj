@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AVINASH | Personal Details</title>
+<style>
+:root{--bg:#080d18;--panel:#111b2d;--blue:#35b8ff;--muted:#a9b8cc;--text:#f4f8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#142b49 0,#080d18 48%);color:var(--text);font:16px Arial,sans-serif}
+header{padding:34px 18px 24px;text-align:center;border-bottom:1px solid #263b56}header h1{font-size:clamp(2.2rem,8vw,4rem);letter-spacing:5px;margin:8px 0;color:var(--blue);text-shadow:0 0 22px #168bdc}header p{letter-spacing:3px;color:var(--muted);margin:0}
+.wrap{width:min(920px,92%);margin:26px auto}.card{background:#111b2ddd;border:1px solid #294766;border-radius:18px;padding:22px;margin:18px 0;box-shadow:0 12px 35px #0005}
+.profile{text-align:center}.avatar{width:116px;height:116px;border-radius:50%;border:3px solid var(--blue);display:grid;place-items:center;margin:0 auto 14px;background:#1b3554;color:#9edcff;font-size:13px}.profile h2{margin:8px 0}.muted{color:var(--muted);line-height:1.6}.chips{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}.chip{border:1px solid #315779;border-radius:30px;padding:7px 12px;color:#bfe8ff;font-size:14px}
+h2.section{color:var(--blue);margin-top:0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{background:#0b1423;border:1px solid #253c58;border-radius:12px;padding:15px}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.photo{aspect-ratio:1;background:linear-gradient(135deg,#142a43,#254b70);border-radius:10px;display:grid;place-items:center;color:#c2d9ee;font-size:13px;text-align:center;padding:8px}
+button{background:var(--blue);color:#04101c;border:0;border-radius:22px;padding:10px 18px;font-weight:bold;cursor:pointer}.socials{display:flex;gap:10px;flex-wrap:wrap}.socials a{color:#bfe8ff;text-decoration:none;border:1px solid #315779;padding:10px 14px;border-radius:22px}
+input,textarea{width:100%;margin:7px 0;padding:11px;border-radius:9px;border:1px solid #315779;background:#081321;color:white}footer{text-align:center;color:var(--muted);padding:25px;font-size:13px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+</style></head>
+<body>
+<header><h1>AVINASH</h1><p>PERSONAL DETAILS</p></header>
+<main class="wrap">
+<section class="card profile"><div class="avatar">ADD YOUR PHOTO</div><h2>Hi, I'm Avinash</h2><p class="muted">Welcome to my personal space. Get to know me, explore my interests, and check out my photos and videos.</p><div class="chips"><span class="chip">My Profile</span><span class="chip">My Gallery</span><span class="chip">My Videos</span></div></section>
+<section class="card"><h2 class="section">About Me</h2><p class="muted">Write a short introduction about yourself here. Share only information you are comfortable making public.</p></section>
+<section class="card"><h2 class="section">My Interests</h2><div class="grid"><div class="tile">🎮 Gaming</div><div class="tile">🎵 Music</div><div class="tile">📸 Photography</div><div class="tile">🎬 Video Creation</div></div></section>
+<section class="card"><h2 class="section">Photo Gallery</h2><div class="gallery"><div class="photo">Photo 1</div><div class="photo">Photo 2</div><div class="photo">Photo 3</div></div></section>
+<section class="card"><h2 class="section">Videos & Reels</h2><p class="muted">Add your favourite video or reel links here.</p></section>
+<section class="card"><h2 class="section">Find Me Online</h2><div class="socials"><a href="#">Instagram</a><a href="#">YouTube</a></div></section>
+<section class="card"><h2 class="section">Leave a Comment</h2><input id="name" placeholder="Your name"><textarea id="comment" rows="3" placeholder="Write a comment"></textarea><button onclick="addComment()">Post comment</button><div id="comments" class="muted"></div></section>
+</main><footer>© <span id="year"></span> AVINASH · Personal website</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();function addComment(){const n=document.getElementById('name').value.trim(),c=document.getElementById('comment').value.trim();if(!n||!c){alert('Please enter your name and comment.');return;}const p=document.createElement('p');p.textContent=n+': '+c;document.getElementById('comments').prepend(p);document.getElementById('name').value='';document.getElementById('comment').value='';}</script>
+</body></html>
